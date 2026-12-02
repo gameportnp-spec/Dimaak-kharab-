@@ -1,0 +1,6 @@
+{
+  "name": "Dimaag Kharab — Nepali Live Quiz & 2D Arcade",
+  "description": "Official showcase for Dimaag Kharab: Nepali Live TV-style quiz arena, 10+ 2D arcade mini-games, dual-coin wallet, WhatsApp community, and support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
